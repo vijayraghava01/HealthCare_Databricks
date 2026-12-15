@@ -1,7 +1,4 @@
 # Databricks notebook source
-
-# COMMAND ----------
-
 from healthcare_data_platform.common.logger import get_logger
 from healthcare_data_platform.common.validation import validate_required_columns
 
